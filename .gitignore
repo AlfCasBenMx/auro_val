@@ -1,0 +1,15 @@
+# Dataset cache (downloaded automatically at runtime)
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.env
+.venv
+env/
+
+# VS Code
+.vscode/
